@@ -1,0 +1,48 @@
+*{
+  font-family:calibri,sans-serif;
+}
+.blog-post-card{
+  background-color:white;
+  width:350px;
+  box-shadow:0.4px 0.4px 5px black;
+  border-radius:15px;
+  margin-top:50px;
+  margin-right:auto;
+  margin-left:auto;
+  text-align:center;
+  }
+
+.post-img{
+  width:100%;
+  border-radius:15px 15px 0px 0px;
+  border-bottom:5px solid black;
+}
+
+.post-content{
+  padding:20px;
+  font-size:18px;
+}
+
+.post-title{
+  color:rgb(49, 49, 49);
+  margin:10px;
+}
+.post-excerpt{
+  margin:10px;
+  color:grey;
+}
+
+.read-more{
+  display:inline-block;
+  background-color:black;
+  color:white;
+  width:100px;
+  margin-top:10px;
+  padding:10px;
+  border-radius:4px;
+}
+
+.read-more:hover{
+  color:white;
+  background-color:grey;
+}

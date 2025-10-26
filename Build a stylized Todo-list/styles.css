@@ -1,0 +1,74 @@
+body{
+  background-color:rgb(237, 234, 234);
+  font-family:ariel,sans-serif;
+  font-size:20px;
+}
+
+.container{
+  width:70%;
+  background-color:white;
+  margin-left:auto;
+  margin-right:auto;
+  border-radius:10px;
+  box-shadow:0.5px 0.5px 10px  rgb(173, 173, 173);
+}
+
+h1{
+  text-align:center;
+  padding:20px;
+}
+
+.todo-list{
+  list-style-type:none;
+  list-style-position:inside;
+}
+
+
+.todo-list>li {
+    display:inline-block;
+    width:92%;
+    height:90px;
+    background-color:rgba(184, 224, 208, 0.408);
+    margin-bottom: 20px;
+    margin-right:40px;
+    padding:2px;
+    border-radius: 10px;
+    opacity:100%;
+}
+
+#input-box{
+  margin:10px;
+}
+
+.sub-item{
+  list-style-type:square;
+  margin-top:5px;
+  
+}
+
+.sub-item>li{
+  padding-left:10px;
+}
+
+.sub-item-link{
+  text-decoration:none;
+  color:green;
+}
+
+.sub-item-link:visited{
+  color:red;
+}
+
+.sub-item-link:hover{
+  color:blue;
+  text-decoration:underline;
+}
+
+.sub-item-link:focus{
+  outline:1.5px solid rgb(0, 255, 153);
+}
+
+.sub-item-link:active{
+  color:rgb(255, 0, 230);
+  text-decoration:underline black;
+}
